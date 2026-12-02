@@ -353,7 +353,7 @@ export class AppComponent implements OnDestroy {
     }
     if (!this.targetIp().trim()) return;
 
-    this.pollTimer = setInterval(() => this.pollStatus(), 3000);
+    this.pollTimer = setInterval(() => this.pollStatus(), 5000);
   }
 
   private pollStatus(): void {
